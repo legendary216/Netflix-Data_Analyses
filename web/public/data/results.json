@@ -1,0 +1,381 @@
+{
+  "overview": {
+    "rows_before": 8807,
+    "rows_after": 8797,
+    "cols_before": 12,
+    "cols_after": 16,
+    "missing_before": {
+      "director": 2634,
+      "cast": 825,
+      "country": 831,
+      "date_added": 10,
+      "rating": 4,
+      "duration": 3
+    },
+    "duplicates": 0,
+    "sklearn_version": "1.6.1"
+  },
+  "statistics": {
+    "movies": {
+      "count": 6131,
+      "mean": 99.565,
+      "median": 98.0,
+      "std": 28.2895,
+      "variance": 800.2961,
+      "min": 3.0,
+      "max": 312.0
+    },
+    "tv_shows": {
+      "count": 2666,
+      "mean_seasons": 1.7513,
+      "median_seasons": 1.0,
+      "std": 1.5502,
+      "pct_one_season": 67.2543
+    },
+    "correlation": {
+      "release_year": {
+        "release_year": 1.0,
+        "year_added": 0.039,
+        "duration_num": -0.206
+      },
+      "year_added": {
+        "release_year": 0.039,
+        "year_added": 1.0,
+        "duration_num": 0.125
+      },
+      "duration_num": {
+        "release_year": -0.206,
+        "year_added": 0.125,
+        "duration_num": 1.0
+      }
+    }
+  },
+  "tests": {
+    "t_test": {
+      "india_mean": 126.9227,
+      "usa_mean": 90.6064,
+      "n_india": 893,
+      "n_usa": 2058,
+      "t": 35.9219,
+      "p": 2.3538096536050844e-210
+    },
+    "chi_square": {
+      "chi2": 228.9088,
+      "p": 2.2672608276782573e-48,
+      "dof": 4,
+      "cramers_v": 0.1613,
+      "table": {
+        "Adults": {
+          "Movie": 2862,
+          "TV Show": 1145
+        },
+        "Kids": {
+          "Movie": 442,
+          "TV Show": 464
+        },
+        "Older Kids": {
+          "Movie": 827,
+          "TV Show": 321
+        },
+        "Teens": {
+          "Movie": 1917,
+          "TV Show": 730
+        },
+        "Unknown": {
+          "Movie": 83,
+          "TV Show": 6
+        }
+      }
+    }
+  },
+  "classification": {
+    "baseline": 0.6972,
+    "model_a": {
+      "name": "Logistic Regression (TF-IDF on description)",
+      "accuracy": 0.7131,
+      "report": {
+        "Movie": {
+          "precision": 0.8112068965517242,
+          "recall": 0.7669111654441728,
+          "f1-score": 0.7884373690825304,
+          "support": 1227.0
+        },
+        "TV Show": {
+          "precision": 0.5233333333333333,
+          "recall": 0.5891181988742964,
+          "f1-score": 0.5542806707855251,
+          "support": 533.0
+        },
+        "accuracy": 0.7130681818181818,
+        "macro avg": {
+          "precision": 0.6672701149425287,
+          "recall": 0.6780146821592345,
+          "f1-score": 0.6713590199340278,
+          "support": 1760.0
+        },
+        "weighted avg": {
+          "precision": 0.7240270049634273,
+          "recall": 0.7130681818181818,
+          "f1-score": 0.7175251417005396,
+          "support": 1760.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          941,
+          286
+        ],
+        [
+          219,
+          314
+        ]
+      ],
+      "top_tv_words": [
+        "series",
+        "docuseries",
+        "adventures",
+        "world",
+        "crimes",
+        "mysteries",
+        "fun",
+        "families",
+        "host",
+        "power",
+        "spain",
+        "collection",
+        "problems",
+        "spinoff",
+        "friends"
+      ],
+      "top_movie_words": [
+        "documentary",
+        "couple",
+        "film",
+        "trip",
+        "man",
+        "stage",
+        "comic",
+        "shares",
+        "christmas",
+        "girlfriend",
+        "stand",
+        "faces",
+        "tries",
+        "special",
+        "comedian"
+      ]
+    },
+    "model_b": {
+      "name": "Decision Tree (year, rating, country)",
+      "accuracy": 0.6358,
+      "report": {
+        "Movie": {
+          "precision": 0.8103813559322034,
+          "recall": 0.6234718826405868,
+          "f1-score": 0.7047443574389682,
+          "support": 1227.0
+        },
+        "TV Show": {
+          "precision": 0.4338235294117647,
+          "recall": 0.6641651031894934,
+          "f1-score": 0.5248332097850259,
+          "support": 533.0
+        },
+        "accuracy": 0.6357954545454545,
+        "macro avg": {
+          "precision": 0.6221024426719841,
+          "recall": 0.6438184929150401,
+          "f1-score": 0.6147887836119971,
+          "support": 1760.0
+        },
+        "weighted avg": {
+          "precision": 0.696344241423457,
+          "recall": 0.6357954545454545,
+          "f1-score": 0.6502599019278597,
+          "support": 1760.0
+        }
+      }
+    }
+  },
+  "clustering": {
+    "k": 4,
+    "elbow": {
+      "k": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "inertia": [
+        0.7904,
+        0.6157,
+        0.5218,
+        0.4606,
+        0.4055,
+        0.3475,
+        0.3009
+      ],
+      "silhouette": [
+        0.2217,
+        0.2087,
+        0.1999,
+        0.2064,
+        0.213,
+        0.2201,
+        0.2371
+      ]
+    },
+    "clusters": {
+      "0": {
+        "countries": [
+          "Egypt",
+          "Hong Kong",
+          "India",
+          "Indonesia",
+          "Netherlands",
+          "Nigeria",
+          "Philippines"
+        ],
+        "top_genres": {
+          "International Movies": 0.3292,
+          "Dramas": 0.2015,
+          "Comedies": 0.1197,
+          "Romantic Movies": 0.072
+        }
+      },
+      "1": {
+        "countries": [
+          "Australia",
+          "Canada",
+          "Ireland",
+          "United Kingdom",
+          "United States"
+        ],
+        "top_genres": {
+          "Dramas": 0.1196,
+          "International Movies": 0.0808,
+          "Comedies": 0.0733,
+          "Documentaries": 0.0606
+        }
+      },
+      "2": {
+        "countries": [
+          "Colombia",
+          "Japan",
+          "Singapore",
+          "South Korea",
+          "Taiwan"
+        ],
+        "top_genres": {
+          "International TV Shows": 0.2301,
+          "International Movies": 0.0984,
+          "Romantic TV Shows": 0.0863,
+          "TV Dramas": 0.0843
+        }
+      },
+      "3": {
+        "countries": [
+          "Argentina",
+          "Belgium",
+          "Brazil",
+          "China",
+          "Denmark",
+          "France",
+          "Germany",
+          "Italy",
+          "Mexico",
+          "Poland",
+          "South Africa",
+          "Spain",
+          "Sweden",
+          "Thailand",
+          "Turkey"
+        ],
+        "top_genres": {
+          "International Movies": 0.2216,
+          "Dramas": 0.1386,
+          "International TV Shows": 0.0849,
+          "Comedies": 0.0756
+        }
+      }
+    }
+  },
+  "apriori": {
+    "min_support": 0.02,
+    "rules": [
+      {
+        "antecedents": "International TV Shows",
+        "consequents": "Romantic TV Shows",
+        "support": 0.036,
+        "confidence": 0.233,
+        "lift": 5.548
+      },
+      {
+        "antecedents": "Crime TV Shows",
+        "consequents": "TV Dramas",
+        "support": 0.02,
+        "confidence": 0.384,
+        "lift": 4.431
+      },
+      {
+        "antecedents": "International TV Shows",
+        "consequents": "TV Dramas",
+        "support": 0.058,
+        "confidence": 0.381,
+        "lift": 4.396
+      },
+      {
+        "antecedents": "Crime TV Shows",
+        "consequents": "International TV Shows",
+        "support": 0.034,
+        "confidence": 0.638,
+        "lift": 4.154
+      },
+      {
+        "antecedents": "Dramas",
+        "consequents": "Independent Movies",
+        "support": 0.067,
+        "confidence": 0.242,
+        "lift": 2.819
+      },
+      {
+        "antecedents": "International TV Shows",
+        "consequents": "TV Comedies",
+        "support": 0.027,
+        "confidence": 0.177,
+        "lift": 2.713
+      },
+      {
+        "antecedents": "Comedies",
+        "consequents": "Romantic Movies",
+        "support": 0.031,
+        "confidence": 0.165,
+        "lift": 2.363
+      },
+      {
+        "antecedents": "Children & Family Movies",
+        "consequents": "Comedies",
+        "support": 0.031,
+        "confidence": 0.421,
+        "lift": 2.214
+      },
+      {
+        "antecedents": "Dramas",
+        "consequents": "International Movies",
+        "support": 0.169,
+        "confidence": 0.611,
+        "lift": 1.953
+      },
+      {
+        "antecedents": "International Movies",
+        "consequents": "Romantic Movies",
+        "support": 0.042,
+        "confidence": 0.135,
+        "lift": 1.93
+      }
+    ]
+  }
+}

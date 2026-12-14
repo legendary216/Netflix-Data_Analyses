@@ -1,0 +1,104 @@
+[
+  {
+    "file": "type_split.png",
+    "section": "visual",
+    "title": "Movies vs TV Shows",
+    "insight": "Movies are 69.7% of the catalogue (6,131 vs 2,666 TV shows)."
+  },
+  {
+    "file": "added_per_year.png",
+    "section": "visual",
+    "title": "Titles added per year",
+    "insight": "Additions rose from 429 in 2016 to 2,016 in 2019. 2021 is a partial year."
+  },
+  {
+    "file": "top_countries.png",
+    "section": "visual",
+    "title": "Top 10 countries",
+    "insight": "The US leads with 3,684 titles, then India (1,046) and the UK (805). Titles can count in several countries."
+  },
+  {
+    "file": "top_genres.png",
+    "section": "visual",
+    "title": "Top 10 genres",
+    "insight": "International Movies (2,752), Dramas (2,427) and Comedies (1,674) lead."
+  },
+  {
+    "file": "ratings.png",
+    "section": "visual",
+    "title": "Most common ratings",
+    "insight": "TV-MA (3,205 titles, 36%) and TV-14 (2,157, 25%) make up about 61% of the catalogue, so most Netflix content is aimed at teens and adults."
+  },
+  {
+    "file": "added_per_month.png",
+    "section": "visual",
+    "title": "Titles added by month",
+    "insight": "Additions are fairly even: from 563 in February to 827 in July."
+  },
+  {
+    "file": "seasons.png",
+    "section": "visual",
+    "title": "Seasons per TV show",
+    "insight": "About 67% of TV shows have only one season."
+  },
+  {
+    "file": "india_content.png",
+    "section": "visual",
+    "title": "Indian content",
+    "insight": "Indian titles went from 13 in 2016 to a peak of 349 in 2018. International Movies (864) and Dramas (662) lead."
+  },
+  {
+    "file": "corr_heatmap.png",
+    "section": "statistics",
+    "title": "Correlation (movies)",
+    "insight": "Release year and duration have a weak negative correlation (-0.21)."
+  },
+  {
+    "file": "duration_hist.png",
+    "section": "statistics",
+    "title": "Movie duration",
+    "insight": "Movies average 99.6 minutes (std 28.3, median 98)."
+  },
+  {
+    "file": "ttest_boxplot.png",
+    "section": "tests",
+    "title": "India vs US movie duration",
+    "insight": "Indian movies average 127 min vs 91 min for US movies (p < 0.001)."
+  },
+  {
+    "file": "chisq_bar.png",
+    "section": "tests",
+    "title": "Rating groups by type",
+    "insight": "Type and rating are related (p < 0.001, Cram\u00e9r's V = 0.16). TV shows have more kids' content."
+  },
+  {
+    "file": "confusion_matrix.png",
+    "section": "models",
+    "title": "Confusion matrix",
+    "insight": "The text model reaches 71.3% accuracy against a 69.7% baseline."
+  },
+  {
+    "file": "feature_importance.png",
+    "section": "models",
+    "title": "Decision tree feature importance",
+    "insight": "Structured features (year, rating, country) are weak predictors: the tree scored 63.6%, below the 69.7% always-Movie baseline. It finds 66% of TV shows, but only 43% of its TV Show predictions are correct."
+  },
+  {
+    "file": "kmeans_choose_k.png",
+    "section": "models",
+    "title": "Choosing K",
+    "insight": "The elbow points to K=4. Silhouette is about 0.2, so clusters overlap."
+  },
+  {
+    "file": "kmeans_clusters.png",
+    "section": "models",
+    "title": "Country clusters",
+    "insight": "Four groups of countries by genre mix."
+  },
+  {
+    "file": "apriori_rules.png",
+    "section": "models",
+    "title": "Genre associations",
+    "insight": "Romantic TV Shows are 5.5x more likely among International TV Shows."
+  }
+]
